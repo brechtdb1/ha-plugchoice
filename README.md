@@ -39,6 +39,7 @@ Home Assistant ───────── HTTPS GET ─────────
 | Charger | Firmware | Notes |
 |---|---|---|
 | Volt Time One (3-phase, 20 A, one connector) | 0.10.2 | Read and control |
+| Volt Time Source 2 (3-phase, 16 A, one connector) | 1.4.11 | Read, *Start charging* and *Stop charging* |
 
 Other chargers on Plugchoice should work as long as they report OCPP 1.6 status and
 meter values, but they have not been tested. Reports (working or not) are welcome in
